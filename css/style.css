@@ -493,6 +493,7 @@ html {
     min-height: 680px;
 }
 
+#header-carousel .carousel-item > picture > img,
 #header-carousel .carousel-item > img {
     position: absolute;
     inset: 0;
