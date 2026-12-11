@@ -831,3 +831,7 @@ figcaption { margin-top: .75rem; font-size: .85rem; color: #637279; }
     .team-item img { aspect-ratio: 1; }
     .card-copy { padding: 1.5rem; }
 }
+
+/* Keep floating field labels and values readable. */
+#contact-form .form-control,
+#contact-form .form-control::placeholder { color: #595959; }
